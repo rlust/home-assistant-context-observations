@@ -23,6 +23,7 @@ Publicly, the important point is not the specific household history but the type
 - A proposal exists.
 - A staged architecture exists.
 - Safety boundaries are defined at a high level.
+- A redacted reference model for dynamic, context-aware suggestions and a gated activation path is documented.
 - No public integration package is published here.
 - No public claim is made that recommendation mode or autonomy is production-ready.
 
@@ -31,10 +32,12 @@ Publicly, the important point is not the specific household history but the type
 1. Refine the proposal based on public feedback.
 2. Define evaluation criteria for observation quality.
 3. Specify the context-memory service boundary more concretely.
-4. Define recommendation-mode acceptance criteria.
-5. Publish implementation artifacts only when they can be shared without private household data.
+4. Evaluate recommendation-mode acceptance criteria with redacted, non-sensitive examples.
+5. Define per-action approval, cooldown, rollback, and audit requirements.
+6. Publish implementation artifacts only when they can be shared without private household data.
 
 ## Quick links
 
 - [Project overview](./README.md)
 - [Home Context Engine proposal](./home-context-engine-proposal.md)
+- [Features and activation plan](./FEATURES_AND_ACTIVATION_PLAN.md)

@@ -14,7 +14,7 @@ It does not contain:
 - live configuration exports
 - private household history or raw telemetry
 
-It currently contains a written proposal and a public status summary so the concept, safety posture, and next milestones can be reviewed in isolation.
+It currently contains a written proposal, a public status summary, and a feature/activation plan so the concept, safety posture, and next milestones can be reviewed in isolation.
 
 ## Project purpose
 
@@ -40,6 +40,7 @@ The design is intentionally conservative:
 
 - [Proposal](./home-context-engine-proposal.md): the primary design document
 - [Status](./STATUS.md): a concise maturity snapshot and next milestones
+- [Features and activation plan](./FEATURES_AND_ACTIVATION_PLAN.md): a redacted reference model for explainable suggestions and staged, bounded activation
 
 ## Intended architecture
 
