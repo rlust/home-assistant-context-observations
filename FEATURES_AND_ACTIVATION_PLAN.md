@@ -39,6 +39,19 @@ Media context should rely on meaningful corroborating signals rather than a sing
 
 This pattern avoids treating background applications, stale states, or unrelated media devices as proof of a household activity.
 
+### Contextual lighting eligibility
+
+Lighting suggestions should be governed by the situation, not simply by a media state. A low-risk music-lighting recommendation is eligible only when all relevant evidence agrees:
+
+- music playback is verified through the designated receiver or playback endpoint
+- the inferred activity is listening to music, rather than television or another media use
+- the intended room is currently occupied
+- confidence is above the action's defined threshold
+- the current light level or time is appropriate for a lighting change
+- the household is inside the action's permitted time window
+
+For example, a warm, lower-brightness living-area suggestion can be limited to an occupied room after sunset during an evening window. If any condition becomes false before approval, the request should expire without changing a device. A daytime, unoccupied, low-confidence, conflicting-media, or late-night context should produce no lighting action.
+
 ### Feedback loop
 
 Recommendation quality improves through explicit human feedback:
@@ -109,12 +122,13 @@ All active behaviors should be reversible, independently disableable, and audita
 Before promoting a suggestion to an approval-based or automatic action, verify:
 
 1. The context evidence is current, sufficient, and non-conflicting.
-2. The action is on the explicit low-risk allowlist.
-3. The action has an understandable reason and a simple reversal.
-4. Feedback has been consistently favorable over a meaningful sample.
-5. A cooldown and individual kill switch are in place.
-6. The action cannot affect excluded safety-sensitive domains.
-7. The outcome is recorded for later review.
+2. The target room is occupied and the proposed action fits the time of day and household activity.
+3. The action is on the explicit low-risk allowlist.
+4. The action has an understandable reason and a simple reversal.
+5. Feedback has been consistently favorable over a meaningful sample.
+6. A cooldown and individual kill switch are in place.
+7. The action cannot affect excluded safety-sensitive domains.
+8. The outcome is recorded for later review.
 
 ## Review cadence
 
